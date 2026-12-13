@@ -1,0 +1,253 @@
+[
+  {
+    "slug": "boombot",
+    "title": "BoomBot",
+    "tagline": "A robot music teacher that plays Boomwhackers with elementary schoolers.",
+    "kind": "Invention",
+    "role": "Inventor",
+    "when": "2024 – now",
+    "where": "Marietta, GA",
+    "categories": ["robotics", "hardware"],
+    "icon": "robot",
+    "what": "BoomBot is an educational robot that plays Boomwhackers (colorful, tuned percussion tubes) to show K–5 students where music and robotics meet. Kids play along with it and get a peek at the circuits and servos that make the rhythm.",
+    "did": [
+      "Designed and built the robot end to end: mechanical design, custom circuits, servo control, and code.",
+      "Gave it a kid-friendly personality with bright colors, LEGO, facial expressions, and play-along interactivity.",
+      "Studied how robots connect with people through visits to Boston Dynamics, the MIT Media Lab, ICRA, and Georgia Tech's Robotic Musicianship Lab.",
+      "Debugged problems with few online answers, like broken servos and a fried board, by reading manuals and libraries and asking mentors."
+    ],
+    "results": [
+      "Played with 188+ students at 14+ school events, focused on Title I schools.",
+      "My most meaningful build: it combines my lifelong passions for music and engineering."
+    ],
+    "tools": ["Servo control", "Microcontrollers", "Custom circuits", "Mechanical design", "HRI"],
+    "links": [{ "label": "Visit boombot.fun", "url": "https://www.boombot.fun" }],
+    "images": []
+  },
+  {
+    "slug": "aldrin",
+    "title": "Project A.L.D.R.I.N.",
+    "tagline": "Software for an autonomous search-and-rescue drone at Georgia Tech Research Institute.",
+    "kind": "Internship",
+    "role": "Robot Software Lead",
+    "when": "Summer 2026",
+    "where": "Georgia Tech Research Institute",
+    "categories": ["robotics", "software"],
+    "icon": "drone",
+    "what": "A small, low-power rescue drone that navigates on its own to help find people who need help. It has to be light, so every bit of computing has to earn its place.",
+    "did": [
+      "Led robot software for a 6-person team.",
+      "Decided what runs on the drone and what runs on a server, balancing processing, memory, and latency limits.",
+      "Fused LiDAR and camera data through ROS2 for SLAM navigation (mapping a space while moving through it).",
+      "Validated autonomous routines and reviewed teammates' GitLab merge requests."
+    ],
+    "results": [
+      "The team's YOLO person detector reached 96% accuracy.",
+      "Paired onboard detection with a server-side vision-language model (VLM)."
+    ],
+    "tools": ["ROS2", "SLAM", "LiDAR", "YOLO", "VLMs", "GitLab"],
+    "links": [],
+    "images": []
+  },
+  {
+    "slug": "carnegie-mellon-racing",
+    "title": "Carnegie Mellon Racing",
+    "tagline": "Driverless safety software and an aero-data circuit board for a Formula SAE race car.",
+    "kind": "Team",
+    "role": "System Lead, Energetics & Software",
+    "when": "2026 – now",
+    "where": "Carnegie Mellon University",
+    "categories": ["hardware", "software"],
+    "icon": "car",
+    "what": "Carnegie Mellon Racing designs, builds, and races student-made Formula SAE cars, including a driverless one. I lead work on both the car's data hardware and its driverless software.",
+    "did": [
+      "Leading the design and testing of a custom sensor PCB in Altium, with firmware, to capture real-time aerodynamic data.",
+      "Building driverless startup and safety checks that verify sensors are ready and flag faults before the car moves.",
+      "Sending compute heartbeats to firmware, reading firmware-reported states over CAN, and loading mission-specific configurations."
+    ],
+    "results": [
+      "In progress this season.",
+      "The aero data will feed both the software and mechanical teams' analysis."
+    ],
+    "tools": ["Altium", "PCB design", "Firmware", "CAN bus", "Safety systems"],
+    "links": [],
+    "images": []
+  },
+  {
+    "slug": "surrealestate",
+    "title": "SurrealEstate",
+    "tagline": "A multi-agent AI realtor that won NVIDIA's track at SteelHacks XIII.",
+    "kind": "Hackathon",
+    "role": "Co-creator",
+    "when": "Sep 2026",
+    "where": "SteelHacks XIII, Pittsburgh",
+    "categories": ["software"],
+    "icon": "house",
+    "what": "An AI-powered virtual real estate agent. Instead of one chatbot, a team of AI agents splits up the research, checks its sources, and reports back.",
+    "did": [
+      "Co-developed a multi-agent system using NVIDIA Nemotron to orchestrate research.",
+      "Built source validation so the agents back up what they find.",
+      "Took it from idea to working demo within the hackathon."
+    ],
+    "results": [
+      "Won NVIDIA's “Beyond the Chatbot” track at SteelHacks XIII.",
+      "Prize: a Jetson Orin Nano 8GB and Brev credits."
+    ],
+    "tools": ["NVIDIA Nemotron", "Multi-agent AI", "LLMs"],
+    "links": [],
+    "images": []
+  },
+  {
+    "slug": "walton-robotics",
+    "title": "Walton Robotics · FRC 2974",
+    "tagline": "Chief programmer for a world-championship high school robotics team.",
+    "kind": "Team",
+    "role": "Chief Programmer, Executive Team",
+    "when": "2023 – 2026",
+    "where": "Walton High School, Marietta, GA",
+    "categories": ["robotics", "software"],
+    "icon": "gear",
+    "what": "A ~40-member FIRST Robotics Competition team that designs, builds, and programs a new competition robot every season.",
+    "did": [
+      "Pioneered vision-guided alignment so the robot lines itself up with targets.",
+      "Built sensor-driven state machines and adaptive autonomous routines that worked around hardware design flaws.",
+      "Founded the Data Analysis & App Development department; its scouting app was open-sourced to 650+ teams.",
+      "Led 29 students, grew the programming team from 3 to 12 members, and mentored 7 student leaders."
+    ],
+    "results": [
+      "Won the Innovation in Control Award twice.",
+      "Faster cycle times on the field.",
+      "Named an FRC Leadership Award State Championship semi-finalist."
+    ],
+    "tools": ["Java", "Computer vision", "State machines", "Autonomous routines"],
+    "links": [],
+    "images": []
+  },
+  {
+    "slug": "humanoid-robots",
+    "title": "Hercules & Zeus2Q",
+    "tagline": "Helped a kid-friendly humanoid robot walk and talk better.",
+    "kind": "Internship",
+    "role": "Humanoid Robotics Intern / Project Lead",
+    "when": "Summer 2025",
+    "where": "System Technology Works, Atlanta",
+    "categories": ["robotics", "hardware"],
+    "icon": "humanoid",
+    "what": "System Technology Works builds affordable, education-focused humanoid robots. I worked on their flagship Zeus2Q and on Hercules, a new robot designed for kids.",
+    "did": [
+      "Studied servo control, mechanical design, and electronics organization.",
+      "Found a foot design flaw in Zeus2Q and proposed new mobile joint pivots.",
+      "Improved Hercules's LLM-powered speech and its mobility."
+    ],
+    "results": [
+      "Helped Hercules walk and balance in realistic, changing environments.",
+      "Brought servo-control lessons back into my own robot, BoomBot."
+    ],
+    "tools": ["Servo control", "Mechanical design", "Electronics", "LLMs"],
+    "links": [],
+    "images": []
+  },
+  {
+    "slug": "project-esther",
+    "title": "Project ESTHER",
+    "tagline": "Human-like waiting behaviors for a wheelchair-tennis robot.",
+    "kind": "Research",
+    "role": "HRI Research Trainee",
+    "when": "Summer 2023",
+    "where": "Georgia Tech CORE Robotics Lab",
+    "categories": ["robotics", "software"],
+    "icon": "tennis",
+    "what": "A human–robot interaction (HRI) research project: a wheelchair tennis-playing robot built to play with people who have mobility disabilities.",
+    "did": [
+      "Designed, programmed, and tested 4 real-time adaptive idle behaviors, meaning what the robot does while it waits for the ball.",
+      "Drove those behaviors with pose estimation, object detection, and simulation."
+    ],
+    "results": [
+      "Identified the most human-like routine, which the lab moved forward to implement."
+    ],
+    "tools": ["Pose estimation", "Object detection", "Simulation", "HRI research"],
+    "links": [],
+    "images": []
+  },
+  {
+    "slug": "tuney",
+    "title": "Tuney.io",
+    "tagline": "Backend data work for an ethical AI music company.",
+    "kind": "Internship",
+    "role": "Backend Intern",
+    "when": "Summer 2024",
+    "where": "Tuney.io, Atlanta",
+    "categories": ["software"],
+    "icon": "wave",
+    "what": "Tuney.io is an ethical AI music company. I worked on the backend pipelines that organize their song library.",
+    "did": [
+      "Built a genre-filtering program to categorize songs more reliably.",
+      "Added language-based sorting to support an upcoming AI vocals feature.",
+      "Worked hands-on with Docker and Python data processing."
+    ],
+    "results": [
+      "More reliable song categorization in the backend and a smoother experience for users."
+    ],
+    "tools": ["Python", "Docker", "Data pipelines"],
+    "links": [],
+    "images": []
+  },
+  {
+    "slug": "goalbuilder",
+    "title": "GoalBuilder",
+    "tagline": "Grow your goals like trees: seeds at the bottom, goals branching upward.",
+    "kind": "Side project",
+    "role": "Solo builder",
+    "when": "2026",
+    "where": "Personal project",
+    "categories": ["web"],
+    "icon": "sprout",
+    "what": "A visual goal planner. Each topic is a seed, and goals stack upward into branches that thicken and sprout leaves as you finish them.",
+    "did": [
+      "Wrote a custom tree layout: a single chain grows straight up, and forks spread out like branches.",
+      "Added pan and pinch-to-zoom, undo, and a details drawer for editing.",
+      "Saves to the browser, stays in sync across open tabs, and imports and exports JSON."
+    ],
+    "results": [
+      "A zero-dependency app that runs entirely in the browser, with no account or server needed."
+    ],
+    "tools": ["JavaScript", "HTML", "CSS", "SVG"],
+    "links": [],
+    "images": [
+      {
+        "src": "screenshots/goalbuilder.jpg",
+        "alt": "GoalBuilder showing four goal trees (Physics, Guitar, Robotics and Math) with finished goals filled in.",
+        "caption": "Four seeds, each growing its own branch of goals."
+      }
+    ]
+  },
+  {
+    "slug": "scribble-showdown",
+    "title": "Scribble Showdown",
+    "tagline": "A team drawing party game for one iPad and the big screen.",
+    "kind": "Side project",
+    "role": "Solo builder",
+    "when": "2026",
+    "where": "Personal project",
+    "categories": ["web"],
+    "icon": "pencil",
+    "what": "One player sketches, their team shouts guesses at the TV, and the clock keeps everybody honest.",
+    "did": [
+      "Built team setup with rotating drawers, timers, rounds, word difficulty, and 10 word categories.",
+      "Added steals, category hints, a speed bonus, and custom words.",
+      "Made an optional “word phone” mode so the TV never shows the secret word."
+    ],
+    "results": [
+      "A single self-contained web page with a 400+ word deck. Open it and play."
+    ],
+    "tools": ["JavaScript", "HTML Canvas", "CSS"],
+    "links": [],
+    "images": [
+      {
+        "src": "screenshots/scribble-showdown.jpg",
+        "alt": "Scribble Showdown setup screen with two teams, Tomato and Sunflower, and house rules for timer, rounds, difficulty and categories.",
+        "caption": "Game setup: teams on the left, house rules on the right."
+      }
+    ]
+  }
+]

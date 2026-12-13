@@ -1,0 +1,17 @@
+{
+  "name": "hrehaan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hrehaan Bhutada's project portfolio: a static site with a zero-dependency build and server.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node server/server.mjs",
+    "test": "node --test",
+    "check": "npm run build && npm test"
+  }
+}

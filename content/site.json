@@ -1,0 +1,87 @@
+{
+  "name": "Hrehaan Bhutada",
+  "firstName": "Hrehaan",
+  "initials": "HB",
+  "url": "",
+  "role": "Electrical & Computer Engineering · Carnegie Mellon ’30",
+  "description": "Hrehaan Bhutada is an ECE student at Carnegie Mellon who builds robots and software: a drum-playing robot teacher, autonomous drone software, and driverless race-car safety systems.",
+  "intro": "I'm an Electrical & Computer Engineering student at Carnegie Mellon. I build robots and software that people enjoy using, from a drum-playing robot teacher to safety systems for a driverless race car.",
+  "highlights": [
+    { "value": "188+", "label": "kids have made music with BoomBot" },
+    { "value": "4", "label": "internships & research roles" },
+    { "value": "2×", "label": "Innovation in Control Award winner" }
+  ],
+  "toolbox": ["C++", "Python", "Java", "ROS2", "Altium", "Docker", "Git", "Linux", "Computer vision", "State machines"],
+  "resume": "",
+  "contact": {
+    "heading": "Let's build something",
+    "text": "I'm always up for talking robots, internships, research, or music. Email is the fastest way to reach me.",
+    "email": "hbhutada@andrew.cmu.edu",
+    "links": [
+      { "label": "LinkedIn", "url": "" },
+      { "label": "GitHub", "url": "" },
+      { "label": "BoomBot website", "url": "https://www.boombot.fun" }
+    ]
+  },
+  "kinds": {
+    "Invention": "sun",
+    "Internship": "sky",
+    "Team": "mint",
+    "Research": "lilac",
+    "Hackathon": "pink",
+    "Side project": "coral"
+  },
+  "categories": {
+    "robotics": "Robotics",
+    "software": "AI & Software",
+    "hardware": "Hardware",
+    "web": "Web apps"
+  },
+  "about": {
+    "heading": "Who I am",
+    "intro": "Outside the lab I'm a lead guitarist, a second-degree black belt, a percussionist, and the family baker. I've lived on three continents, and I bring the same mix of discipline and play to everything I build.",
+    "quote": {
+      "text": "Trust thyself: every heart vibrates to that iron string.",
+      "by": "Ralph Waldo Emerson, “Self-Reliance”",
+      "note": "Transcendentalism, philosophy, and meditation keep me grounded."
+    },
+    "tiles": [
+      {
+        "title": "Lead guitarist",
+        "text": "Playing since I was six. Headlined 11 School of Rock concerts for crowds of 200+ and mentored 26 first-year players.",
+        "icon": "guitar",
+        "accent": "sun"
+      },
+      {
+        "title": "2nd Dan black belt",
+        "text": "22 belts across Karate, Muay Thai-Jujitsu and Taekwondo. Junior instructor. Hardest move I've landed: the 540° kick.",
+        "icon": "belt",
+        "accent": "coral"
+      },
+      {
+        "title": "Percussionist",
+        "text": "Mastery Band soloist on 25+ percussion instruments. My band director once called me the “heart of the drumline.”",
+        "icon": "drum",
+        "accent": "sky"
+      },
+      {
+        "title": "Baker",
+        "text": "Officially the family's Gatekeeper of the Pantry. Specialty: healthier takes on cheesecake and tiramisu.",
+        "icon": "cupcake",
+        "accent": "pink"
+      },
+      {
+        "title": "Three continents",
+        "text": "I've lived on three continents and speak English, Spanish, Hindi and Marwari. I love digging into world cultures.",
+        "icon": "globe",
+        "accent": "mint"
+      },
+      {
+        "title": "Giving back",
+        "text": "3,000+ sandwiches made for neighbors facing food insecurity, and a U.S. President's Gold Medal for Service.",
+        "icon": "heart",
+        "accent": "lilac"
+      }
+    ]
+  }
+}
