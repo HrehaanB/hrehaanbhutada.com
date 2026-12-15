@@ -7,7 +7,6 @@
     "role": "Inventor",
     "when": "2024 – now",
     "where": "Marietta, GA",
-    "categories": ["robotics", "hardware"],
     "icon": "robot",
     "what": "BoomBot is an educational robot that plays Boomwhackers (colorful, tuned percussion tubes) to show K–5 students where music and robotics meet. Kids play along with it and get a peek at the circuits and servos that make the rhythm.",
     "did": [
@@ -32,7 +31,6 @@
     "role": "Robot Software Lead",
     "when": "Summer 2026",
     "where": "Georgia Tech Research Institute",
-    "categories": ["robotics", "software"],
     "icon": "drone",
     "what": "A small, low-power rescue drone that navigates on its own to help find people who need help. It has to be light, so every bit of computing has to earn its place.",
     "did": [
@@ -57,7 +55,6 @@
     "role": "System Lead, Energetics & Software",
     "when": "2026 – now",
     "where": "Carnegie Mellon University",
-    "categories": ["hardware", "software"],
     "icon": "car",
     "what": "Carnegie Mellon Racing designs, builds, and races student-made Formula SAE cars, including a driverless one. I lead work on both the car's data hardware and its driverless software.",
     "did": [
@@ -81,7 +78,6 @@
     "role": "Co-creator",
     "when": "Sep 2026",
     "where": "SteelHacks XIII, Pittsburgh",
-    "categories": ["software"],
     "icon": "house",
     "what": "An AI-powered virtual real estate agent. Instead of one chatbot, a team of AI agents splits up the research, checks its sources, and reports back.",
     "did": [
@@ -105,7 +101,6 @@
     "role": "Chief Programmer, Executive Team",
     "when": "2023 – 2026",
     "where": "Walton High School, Marietta, GA",
-    "categories": ["robotics", "software"],
     "icon": "gear",
     "what": "A ~40-member FIRST Robotics Competition team that designs, builds, and programs a new competition robot every season.",
     "did": [
@@ -131,7 +126,6 @@
     "role": "Humanoid Robotics Intern / Project Lead",
     "when": "Summer 2025",
     "where": "System Technology Works, Atlanta",
-    "categories": ["robotics", "hardware"],
     "icon": "humanoid",
     "what": "System Technology Works builds affordable, education-focused humanoid robots. I worked on their flagship Zeus2Q and on Hercules, a new robot designed for kids.",
     "did": [
@@ -155,7 +149,6 @@
     "role": "HRI Research Trainee",
     "when": "Summer 2023",
     "where": "Georgia Tech CORE Robotics Lab",
-    "categories": ["robotics", "software"],
     "icon": "tennis",
     "what": "A human–robot interaction (HRI) research project: a wheelchair tennis-playing robot built to play with people who have mobility disabilities.",
     "did": [
@@ -177,7 +170,6 @@
     "role": "Backend Intern",
     "when": "Summer 2024",
     "where": "Tuney.io, Atlanta",
-    "categories": ["software"],
     "icon": "wave",
     "what": "Tuney.io is an ethical AI music company. I worked on the backend pipelines that organize their song library.",
     "did": [
@@ -200,7 +192,6 @@
     "role": "Solo builder",
     "when": "2026",
     "where": "Personal project",
-    "categories": ["web"],
     "icon": "sprout",
     "what": "A visual goal planner. Each topic is a seed, and goals stack upward into branches that thicken and sprout leaves as you finish them.",
     "did": [
@@ -229,7 +220,6 @@
     "role": "Solo builder",
     "when": "2026",
     "where": "Personal project",
-    "categories": ["web"],
     "icon": "pencil",
     "what": "One player sketches, their team shouts guesses at the TV, and the clock keeps everybody honest.",
     "did": [

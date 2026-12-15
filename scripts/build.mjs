@@ -91,10 +91,6 @@ export async function build({ root = PROJECT_ROOT, outDir = path.join(root, 'dis
   manifest['styles.css'] = `assets/${fingerprint('styles.css', css)}`;
   await emit(resolvedOut, manifest['styles.css'], css);
 
-  const js = await readFile(path.join(srcDir, 'main.js'));
-  manifest['main.js'] = `assets/${fingerprint('main.js', js)}`;
-  await emit(resolvedOut, manifest['main.js'], js);
-
   // 3. Public files, copied verbatim.
   for (const { abs, rel } of publicFiles) await emit(resolvedOut, rel, await readFile(abs));
   await emit(resolvedOut, 'favicon.svg', logoSvg().replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '));
@@ -107,7 +103,7 @@ export async function build({ root = PROJECT_ROOT, outDir = path.join(root, 'dis
   // A link-preview image (src/public/og-image.jpg or .png) is used once site.url is set.
   const ogName = ['og-image.jpg', 'og-image.png'].find((n) => publicNames.has(n));
   const ogImage = ogName ? { path: ogName, ...imageSize(await readFile(path.join(publicDir, ogName))) } : null;
-  const base = { site, projects, asset, imageSizes, ogImage, year: new Date().getFullYear() };
+  const base = { site, projects, asset, imageSizes, ogImage };
 
   await emit(resolvedOut, 'index.html', renderHome({ ...base, root: './' }).toString());
   for (const [i, project] of projects.entries()) {

@@ -1,28 +1,13 @@
 {
   "name": "Hrehaan Bhutada",
-  "firstName": "Hrehaan",
   "initials": "HB",
   "url": "",
-  "role": "Electrical & Computer Engineering · Carnegie Mellon ’30",
   "description": "Hrehaan Bhutada is an ECE student at Carnegie Mellon who builds robots and software: a drum-playing robot teacher, autonomous drone software, and driverless race-car safety systems.",
-  "intro": "I'm an Electrical & Computer Engineering student at Carnegie Mellon. I build robots and software that people enjoy using, from a drum-playing robot teacher to safety systems for a driverless race car.",
-  "highlights": [
-    { "value": "188+", "label": "kids have made music with BoomBot" },
-    { "value": "4", "label": "internships & research roles" },
-    { "value": "2×", "label": "Innovation in Control Award winner" }
+  "tagline": [
+    { "text": "Electrical & Computer Engineering", "red": "@ Carnegie Mellon" },
+    { "text": "Build for Others,", "red": "with Others." }
   ],
-  "toolbox": ["C++", "Python", "Java", "ROS2", "Altium", "Docker", "Git", "Linux", "Computer vision", "State machines"],
   "resume": "",
-  "contact": {
-    "heading": "Let's build something",
-    "text": "I'm always up for talking robots, internships, research, or music. Email is the fastest way to reach me.",
-    "email": "hbhutada@andrew.cmu.edu",
-    "links": [
-      { "label": "LinkedIn", "url": "" },
-      { "label": "GitHub", "url": "" },
-      { "label": "BoomBot website", "url": "https://www.boombot.fun" }
-    ]
-  },
   "kinds": {
     "Invention": "sun",
     "Internship": "sky",
@@ -30,12 +15,6 @@
     "Research": "lilac",
     "Hackathon": "pink",
     "Side project": "coral"
-  },
-  "categories": {
-    "robotics": "Robotics",
-    "software": "AI & Software",
-    "hardware": "Hardware",
-    "web": "Web apps"
   },
   "about": {
     "heading": "Who I am",

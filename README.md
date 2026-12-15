@@ -28,8 +28,8 @@ Opens at <http://localhost:4321>. It rebuilds whenever you change anything in
 
 Everything you'd normally change is in two JSON files.
 
-- **`content/site.json`**: your name, intro, highlight numbers, toolbox, contact
-  links, the "Who I am" tiles, and the colors and filter categories.
+- **`content/site.json`**: your name, tagline lines (a white `text` part and an optional `red` part),
+  the "Who I am" tiles, and the card colors for each kind of project.
 - **`content/projects.json`**: one entry per project, in the order they appear.
 
 ### Add a project
@@ -43,7 +43,6 @@ tells you exactly which project and field to fix.
 | `slug` | URL name, like `my-robot` → `/projects/my-robot/` |
 | `title`, `tagline` | Tagline ≤ 110 characters so cards stay even |
 | `kind` | One of the `kinds` in `site.json`; it sets the card color |
-| `categories` | Keys from `categories` in `site.json`; these drive the filter buttons |
 | `icon` | One of: `robot drone car house gear humanoid tennis wave sprout pencil` (see `lib/art.mjs`) |
 | `role`, `when`, `where` | Shown as the three fact boxes |
 | `what` | One short paragraph |
@@ -67,9 +66,7 @@ hero. Remove your phone number from the copy you publish.
 1. **Set `url`** in `content/site.json` to your real address (for example
    `https://hrehaan.dev`). This turns on canonical links, `sitemap.xml`, and the
    link-preview image for LinkedIn and iMessage.
-2. **Fill in LinkedIn and GitHub** in `site.json` under `contact.links`. Empty
-   links are hidden.
-3. Run `npm run check`.
+2. Run `npm run check`.
 
 ## Deploy
 
@@ -89,20 +86,19 @@ The output in `dist/` is plain static files.
 
 ```
 content/        site.json + projects.json: the only files you need to edit
-src/            styles.css, main.js, assets/ (hashed), public/ (copied as-is)
+src/            styles.css, assets/ (hashed), public/ (copied as-is)
 lib/            templates, art, content checks, security headers
 scripts/        build.mjs, dev.mjs
 server/         server.mjs: a zero-dependency static server
 test/           node:test suites for the server and the build
 ```
 
-- **Pages are pre-rendered HTML.** Everything is readable without JavaScript;
-  `main.js` (under 1 KB) only adds the project filters and the copy-email button.
+- **Pages are pre-rendered HTML** with no JavaScript at all.
 - **Templates escape by default.** `lib/html.mjs` escapes every value unless it is
   explicitly marked as trusted markup, and content links must be `https://`.
 - **Strict Content-Security-Policy**: no inline scripts or styles. The only
   third-party origins are Google Fonts.
-- **Accessibility**: semantic landmarks, a skip link, visible focus rings,
+- **Accessibility**: semantic landmarks, visible focus rings,
   WCAG AA contrast on every text and color pair, and all motion turned off for
   people who ask their OS for reduced motion.
 - **Server hardening**: GET/HEAD only, path-traversal, dotfile and symlink
