@@ -18,49 +18,46 @@
   },
   "about": {
     "heading": "Who I am",
-    "intro": "Outside the lab I'm a lead guitarist, a second-degree black belt, a percussionist, and the family baker. I've lived on three continents, and I bring the same mix of discipline and play to everything I build.",
-    "quote": {
-      "text": "Trust thyself: every heart vibrates to that iron string.",
-      "by": "Ralph Waldo Emerson, “Self-Reliance”",
-      "note": "Transcendentalism, philosophy, and meditation keep me grounded."
-    },
-    "tiles": [
+    "hint": "Tap a picture to read the story behind it.",
+    "collage": [
       {
-        "title": "Lead guitarist",
-        "text": "Playing since I was six. Headlined 11 School of Rock concerts for crowds of 200+ and mentored 26 first-year players.",
-        "icon": "guitar",
-        "accent": "sun"
-      },
-      {
-        "title": "2nd Dan black belt",
-        "text": "22 belts across Karate, Muay Thai-Jujitsu and Taekwondo. Junior instructor. Hardest move I've landed: the 540° kick.",
-        "icon": "belt",
-        "accent": "coral"
-      },
-      {
-        "title": "Percussionist",
-        "text": "Mastery Band soloist on 25+ percussion instruments. My band director once called me the “heart of the drumline.”",
-        "icon": "drum",
-        "accent": "sky"
-      },
-      {
+        "art": "cheesecake",
         "title": "Baker",
-        "text": "Officially the family's Gatekeeper of the Pantry. Specialty: healthier takes on cheesecake and tiramisu.",
-        "icon": "cupcake",
-        "accent": "pink"
+        "text": "Officially the family's Gatekeeper of the Pantry. Specialty: healthier takes on cheesecake and tiramisu."
       },
       {
-        "title": "Three continents",
-        "text": "I've lived on three continents and speak English, Spanish, Hindi and Marwari. I love digging into world cultures.",
-        "icon": "globe",
-        "accent": "mint"
-      },
-      {
+        "art": "sandwich",
         "title": "Giving back",
-        "text": "3,000+ sandwiches made for neighbors facing food insecurity, and a U.S. President's Gold Medal for Service.",
-        "icon": "heart",
-        "accent": "lilac"
+        "text": "3,000+ sandwiches made for neighbors facing food insecurity, and a U.S. President's Gold Medal for Service."
+      },
+      {
+        "art": "belt",
+        "title": "2nd Dan black belt",
+        "text": "22 belts across Karate, Muay Thai-Jujitsu and Taekwondo. Junior instructor. Hardest move I've landed: the 540° kick."
+      },
+      {
+        "art": "drum",
+        "title": "Percussionist",
+        "text": "Mastery Band soloist on 25+ percussion instruments. My band director once called me the “heart of the drumline.”"
+      },
+      {
+        "art": "meditation",
+        "title": "Staying grounded",
+        "text": "Transcendentalism, philosophy, and meditation keep me grounded.",
+        "quote": {
+          "text": "Trust thyself: every heart vibrates to that iron string.",
+          "by": "Ralph Waldo Emerson, “Self-Reliance”"
+        }
+      },
+      {
+        "art": "guitar",
+        "title": "Lead guitarist",
+        "text": "Playing since I was six. Headlined 11 School of Rock concerts for crowds of 200+ and mentored 26 first-year players."
       }
-    ]
+    ],
+    "travel": {
+      "title": "Three continents",
+      "text": "I've lived on three continents and speak English, Spanish, Hindi and Marwari. I love digging into world cultures."
+    }
   }
 }

@@ -29,8 +29,25 @@ Opens at <http://localhost:4321>. It rebuilds whenever you change anything in
 Everything you'd normally change is in two JSON files.
 
 - **`content/site.json`**: your name, tagline lines (a white `text` part and an optional `red` part),
-  the "Who I am" tiles, and the card colors for each kind of project.
+  the "Who I am" stories, and the card colors for each kind of project.
 - **`content/projects.json`**: one entry per project, in the order they appear.
+
+### The "Who I am" collage
+
+`about.collage` in `site.json` lists the six pictures in reading order: the top
+row left to right, then the bottom row. Each has an `art` name (`cheesecake`,
+`sandwich`, `belt`, `drum`, `meditation`, `guitar`), a short `title` for the
+label, and the `text` that appears when someone taps it. Any picture can also
+carry a `quote` (`text` and `by`). `about.travel` is the map strip under the
+collage (Switzerland → South Africa → United States).
+
+The drawings themselves are code in `lib/about-art.mjs`. The belt shows your
+last name, taken from `name`. The map outlines in `lib/travel-data.mjs` were
+generated from Natural Earth's public-domain country shapes, so changing the
+countries means regenerating that file.
+
+The pop-ups use the browser's built-in popover feature, so they need no
+JavaScript: Esc or a tap outside closes them, and focus returns to the picture.
 
 ### Add a project
 

@@ -52,6 +52,21 @@ test('validation reports every problem with a clear location', async () => {
   );
 });
 
+test('the "Who I am" collage needs six different, known pictures', async () => {
+  const { site, projects } = await loadContent(path.join(ROOT, 'content'));
+  const short = structuredClone(site);
+  short.about.collage.pop();
+  assert.throws(() => validateContent({ site: short, projects }), /exactly 6 pictures/);
+
+  const unknown = structuredClone(site);
+  unknown.about.collage[0].art = 'pizza';
+  assert.throws(() => validateContent({ site: unknown, projects }), /unknown picture "pizza"/);
+
+  const twice = structuredClone(site);
+  twice.about.collage[1].art = twice.about.collage[0].art;
+  assert.throws(() => validateContent({ site: twice, projects }), /used twice/);
+});
+
 test('reads image dimensions from JPEG and PNG headers', async () => {
   const jpg = await readFile(path.join(ROOT, 'src/assets/screenshots/goalbuilder.jpg'));
   assert.deepEqual(imageSize(jpg), { width: 1280, height: 720 });
